@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roblox Activity</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg"></div>
+  <main class="container">
+    <header>
+      <div>
+        <div class="eyebrow">ROBLOX TRACKER</div>
+        <h1>Activity Dashboard</h1>
+        <p>ดูว่าเล่นเกมอะไรไปบ้างและใช้เวลาเท่าไหร่</p>
+      </div>
+      <button id="refresh">รีเฟรช</button>
+    </header>
+
+    <section class="setup glass">
+      <label for="userId">Roblox UserId</label>
+      <div class="input-row">
+        <input id="userId" placeholder="เช่น 123456789">
+        <button id="load">โหลดข้อมูล</button>
+      </div>
+      <small>ข้อมูลจะถูกอ่านจาก API ของโปรเจกต์นี้</small>
+    </section>
+
+    <section class="stats">
+      <article class="stat glass">
+        <span>วันนี้</span>
+        <strong id="total">0m</strong>
+      </article>
+      <article class="stat glass">
+        <span>เกมวันนี้</span>
+        <strong id="games">0</strong>
+      </article>
+      <article class="stat glass">
+        <span>Session ล่าสุด</span>
+        <strong id="last">—</strong>
+      </article>
+    </section>
+
+    <section class="glass panel">
+      <div class="panel-title">
+        <h2>เกมที่เล่นวันนี้</h2>
+        <span id="status">ยังไม่ได้โหลด</span>
+      </div>
+      <div id="gamesList" class="games-list">
+        <div class="empty">ใส่ UserId แล้วกดโหลดข้อมูล</div>
+      </div>
+    </section>
+
+    <section class="glass panel">
+      <div class="panel-title">
+        <h2>ประวัติล่าสุด</h2>
+      </div>
+      <div id="history" class="history"></div>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
