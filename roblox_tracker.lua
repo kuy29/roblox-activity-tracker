@@ -6,8 +6,8 @@ local Players = game:GetService("Players")
 local MarketplaceService = game:GetService("MarketplaceService")
 
 local player = Players.LocalPlayer
-local API_URL = "https://YOUR-DOMAIN.com"
-local API_KEY = "CHANGE_THIS_KEY"
+local API_URL = "https://roblox-activity-tracker.onrender.com"
+local API_KEY = "f240cec736c0f9745939d5aea9469bc2"
 
 local function requestJson(path, body)
     local payload = game:GetService("HttpService"):JSONEncode(body)
